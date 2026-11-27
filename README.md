@@ -21,6 +21,8 @@ Dostępne są dwie metody instalacji:
 
 ➡️ [Pobierz najnowszą wersję](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/latest)
 
+➡️ [Strona projektu na marko22.pl](https://marko22.pl/routine)
+
 ## Windows SmartScreen / instalator EXE
 
 Windows może wyświetlić ostrzeżenie SmartScreen, ponieważ instalator EXE nie posiada komercyjnego podpisu cyfrowego. Komunikat ten nie oznacza automatycznie wykrycia wirusa. Finalny instalator ROUTINE nie ma jeszcze gotowego publicznego raportu; możesz sprawdzić plik samodzielnie w [VirusTotal](https://www.virustotal.com/gui/home/upload). Jeśli nie chcesz uruchamiać EXE, dostępna jest również wersja ZIP do instalacji ręcznej.
