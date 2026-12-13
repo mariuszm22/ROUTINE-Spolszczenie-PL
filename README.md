@@ -1,152 +1,46 @@
-<p align="center">
-  <img src="banner.png" alt="ROUTINE — Spolszczenie PL">
-</p>
+<p align="center"><img src="banner.png" alt="ROUTINE — Spolszczenie PL"></p>
 
-# ROUTINE — Spolszczenie PL
+# ROUTINE — spolszczenie PL
 
-Kompletne fanowskie polskie tłumaczenie gry ROUTINE.
+**1.0.0 · 16.08.2026 · Windows / Steam**
 
-Wersja: **v1.0.0**
+Polski interfejs, dialogi, terminale, dokumenty i komunikaty. Polski jest osobnym językiem gry. Teksty stanowiące część niektórych grafik mogą pozostać w oryginale.
 
-Tłumaczenie obejmuje 1543 wpisy lokalizacyjne. Polski został dodany jako osobny język w menu gry, a angielska lokalizacja nie jest zastępowana. Teksty będące integralną częścią grafik lub tekstur mogą pozostać w języku oryginalnym.
+*Spolszczenie powstało przy współudziale AI. [Więcej informacji](https://forum.marko22.pl/t/spolszczenia-marko22-a-sztuczna-inteligencja/126).*
 
-## 📦 Aktualne wydanie
+## Pobieranie
 
-**v1.0.0**
+[EXE — instalator](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/download/v1.0.0/marko22-Instalator-ROUTINE-v1.exe) · [ZIP — instalacja ręczna](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/download/v1.0.0/ROUTINE_PL_v1.0.0.zip) · [marko22.pl](https://marko22.pl/pobieranie#routine) · [Nexus Mods](https://www.nexusmods.com/routine/mods/17?tab=files) · [Wydanie GitHub](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/tag/v1.0.0)
 
-Dostępne są dwie metody instalacji:
+Przy instalacji ręcznej rozpakuj plik *.pak* do **Routine\Content\Paks** w katalogu gry. Następnie wybierz **Polski** w ustawieniach. EXE nie ma komercyjnego podpisu cyfrowego.
 
-- **EXE** — automatyczny instalator marko22 (zalecany)
-- **ZIP** — instalacja ręczna
+[Sumy SHA-256 załączników](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/tag/v1.0.0)
 
-➡️ [Pobierz najnowszą wersję](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/releases/latest)
-
-➡️ [Strona projektu na marko22.pl](https://marko22.pl/routine)
-
-## Windows SmartScreen / instalator EXE
-
-Windows może wyświetlić ostrzeżenie SmartScreen, ponieważ instalator EXE nie posiada komercyjnego podpisu cyfrowego. Komunikat ten nie oznacza automatycznie wykrycia wirusa. Finalny instalator ROUTINE nie ma jeszcze gotowego publicznego raportu; możesz sprawdzić plik samodzielnie w [VirusTotal](https://www.virustotal.com/gui/home/upload). Jeśli nie chcesz uruchamiać EXE, dostępna jest również wersja ZIP do instalacji ręcznej.
-
-**SmartScreen:** kliknij **„Więcej informacji”**, a następnie **„Uruchom mimo to”**.
-
----
-
-## 📷 Zrzuty ekranu
+## Zrzuty ekranu
 
 <p align="center">
-  <img src="screenshots/02-document-translation.png" alt="ROUTINE — zrzut ekranu 2" width="48%">
-  <img src="screenshots/03-terminal-email.png" alt="ROUTINE — zrzut ekranu 3" width="48%">
+  <a href="screenshots/02-document-translation.png"><img src="screenshots/02-document-translation.png" alt="ROUTINE — zrzut ekranu 2" width="48%"></a>
+  <a href="screenshots/03-terminal-email.png"><img src="screenshots/03-terminal-email.png" alt="ROUTINE — zrzut ekranu 3" width="48%"></a>
 </p>
 
 <p align="center">
-  <img src="screenshots/04-birth-area.png" alt="ROUTINE — zrzut ekranu 4" width="48%">
-  <img src="screenshots/05-safety-notice.png" alt="ROUTINE — zrzut ekranu 5" width="48%">
+  <a href="screenshots/04-birth-area.png"><img src="screenshots/04-birth-area.png" alt="ROUTINE — zrzut ekranu 4" width="48%"></a>
+  <a href="screenshots/05-safety-notice.png"><img src="screenshots/05-safety-notice.png" alt="ROUTINE — zrzut ekranu 5" width="48%"></a>
 </p>
 
 <p align="center">
-  <img src="screenshots/06-union-plaza.png" alt="ROUTINE — zrzut ekranu 6" width="48%">
-  <img src="screenshots/01-cat-tutorial.png" alt="ROUTINE — zrzut ekranu 1" width="48%">
+  <a href="screenshots/06-union-plaza.png"><img src="screenshots/06-union-plaza.png" alt="ROUTINE — zrzut ekranu 6" width="48%"></a>
+  <a href="screenshots/01-cat-tutorial.png"><img src="screenshots/01-cat-tutorial.png" alt="ROUTINE — zrzut ekranu 1" width="48%"></a>
 </p>
 
----
+[Pełna galeria](https://marko22.pl/routine#gallery) · [Kulisy spolszczenia](https://marko22.pl/assets/downloads/routine/Kulisy_spolszczenia_ROUTINE)
 
-## 📋 Zawartość tłumaczenia
+## Pytania i zgłaszanie błędów
 
-Spolszczenie obejmuje:
+[GitHub Issues](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/issues) · [Wątek na forum marko22](https://forum.marko22.pl/t/routine-spolszczenie-pl/131)
 
-- menu i interfejs użytkownika,
-- dialogi,
-- terminale,
-- dokumenty i notatki,
-- komunikaty systemowe,
-- nazwy lokacji,
-- pozostałe teksty lokalizacyjne zawarte w LOCRES.
+Podaj wersję spolszczenia, miejsce wystąpienia błędu i w miarę możliwości dołącz zrzut ekranu.
 
----
+**Autor i redakcja — marko22.** Projekt fanowski, niezwiązany z twórcami ani wydawcą gry. Prawa do gry należą do ich właścicieli. [Dobrowolne wsparcie](https://paypal.me/mariuszm22).
 
-## ⚙️ Instalacja
-
-### 🖥️ Instalator automatyczny — EXE (zalecany)
-
-1. Pobierz `marko22-Instalator-ROUTINE-v1.exe` z sekcji **Releases**.
-2. Uruchom instalator.
-3. Instalator automatycznie wykryje grę i sprawdzi zgodność wersji.
-4. Jeżeli gra nie zostanie wykryta automatycznie, wskaż jej katalog ręcznie.
-5. Postępuj zgodnie z instrukcjami instalatora.
-6. Uruchom grę.
-
-Jeśli gra nie uruchomi się po polsku, wybierz **język Polski** w ustawieniach.
-
-### 📦 Instalacja ręczna — ZIP
-
-1. Pobierz `ROUTINE_PL_v1.0.0.zip` z sekcji **Releases**.
-2. Wypakuj archiwum.
-3. Skopiuj plik:
-
-   ```
-   ROUTINE_PL_v1.0.0.pak
-   ```
-
-   do katalogu:
-
-   ```
-   ...\Routine\Routine\Content\Paks\
-   ```
-
-4. Uruchom grę.
-
-Jeśli gra nie uruchomi się po polsku, wybierz **język Polski** w ustawieniach.
-
----
-
-## 🗑️ Deinstalacja
-
-### 🖥️ Spolszczenie zainstalowane przez EXE
-
-Uruchom ponownie `marko22-Instalator-ROUTINE-v1.exe` i wybierz opcję **Odinstaluj spolszczenie**.
-
-### 📦 Spolszczenie zainstalowane ręcznie z ZIP
-
-Usuń plik:
-
-```
-ROUTINE_PL_v1.0.0.pak
-```
-
-z katalogu:
-
-```
-...\Routine\Routine\Content\Paks\
-```
-
----
-
-## 🐞 Zgłaszanie błędów
-
-Błędy tłumaczenia można zgłaszać przez [GitHub Issues](https://github.com/mariuszm22/ROUTINE-Spolszczenie-PL/issues).
-
-Najlepiej dołączyć:
-
-- zrzut ekranu,
-- opis miejsca występowania błędu,
-- tekst lub sytuację, której dotyczy problem.
-
----
-
-## ☕ Dobrowolne wsparcie
-
-Jeżeli chcesz dobrowolnie wesprzeć dalszy rozwój projektów marko22:
-
-➡️ [PayPal](https://paypal.me/mariuszm22)
-
-Wsparcie projektu jest całkowicie dobrowolne.
-
----
-
-## ⚠️ Informacja
-
-Projekt jest nieoficjalnym fanowskim tłumaczeniem i nie jest powiązany z twórcami ani wydawcą ROUTINE.
-
----
-
-## 🎮 Miłej gry!
+**Miłej gry!**
